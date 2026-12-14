@@ -55,7 +55,15 @@
 ---
 
 <div align="center">
+---
 
+
+***সতর্কবার্তা***
+> এটি শুধুমাত্র **শিক্ষা ও সিকিউরিটি রিসার্চ (Educational Purpose Only)**-এর উদ্দেশ্যে তৈরি। যে ব্যক্তি এটি ব্যবহার করবেন, **তার সব ধরনের দায়ভার সম্পূর্ণরূপে সেই ব্যবহারকারীর নিজের**। অনুমতি ছাড়া কারও ফোনের ক্যামেরা, মাইক্রোফোন বা অডিওতে অ্যাক্সেস নেওয়া সম্পূর্ণ নিষিদ্ধ ও দণ্ডনীয়।
+
+
+***DISCLAIMAR***
+  > **For educational and authorized security research purposes only.** **All responsibility belongs solely to the user who uses it.** Any unauthorized access to another device's camera, microphone, or audio is strictly prohibited.
 ```text
   ______________________________________________________
  /                                                      \
